@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": {
+      "item": "minecraft:iron_boots"
+    },
+    "Y": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Z": {
+      "item": "minecraft:orange_dye"
+    }
+  },
+  "pattern": [
+    "YYY",
+    "ZXZ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "osha:osha_boots"
+  }
+}

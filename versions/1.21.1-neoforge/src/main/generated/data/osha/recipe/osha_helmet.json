@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": {
+      "item": "minecraft:iron_ingot"
+    },
+    "X": {
+      "item": "minecraft:iron_helmet"
+    },
+    "Y": {
+      "item": "minecraft:leather"
+    },
+    "Z": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "ZXZ",
+    " Y "
+  ],
+  "result": {
+    "count": 1,
+    "id": "osha:osha_helmet"
+  }
+}

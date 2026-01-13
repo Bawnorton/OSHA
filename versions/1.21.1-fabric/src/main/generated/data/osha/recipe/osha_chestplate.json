@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": {
+      "item": "minecraft:yellow_dye"
+    },
+    "X": {
+      "item": "minecraft:leather_chestplate"
+    },
+    "Y": {
+      "item": "minecraft:iron_nugget"
+    },
+    "Z": {
+      "item": "minecraft:orange_dye"
+    }
+  },
+  "pattern": [
+    "ZWZ",
+    "YXY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "osha:osha_chestplate"
+  }
+}

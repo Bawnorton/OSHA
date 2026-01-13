@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": {
+      "item": "minecraft:leather_leggings"
+    },
+    "Y": {
+      "item": "minecraft:iron_nugget"
+    },
+    "Z": {
+      "item": "minecraft:blue_dye"
+    }
+  },
+  "pattern": [
+    "YXY",
+    "Z Z"
+  ],
+  "result": {
+    "count": 1,
+    "id": "osha:osha_leggings"
+  }
+}

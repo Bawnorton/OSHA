@@ -1,0 +1,26 @@
+/give Bawnorton osha:osha_boots
+/gamemode sue
+/gamemode survival
+/give Bawnorton osha:osha_helmet
+/give Bawnorton osha:osha_chestplate
+/give Bawnorton osha:osha_leggings
+/give Bawnorton minecraft:item_frame 64
+/gamemode creative
+/gamemode spectator
+/gamemode creative
+/time set noon
+/summon husk ~ ~ ~ {NoAI:1b}
+/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.head from entity Bawnorton weapon.mainhand
+/time set noon
+/gamerule doDaylightCycle false
+/weather clear 9999d
+/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.head from entity Bawnorton weapon.mainhand
+/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.chest from entity Bawnorton weapon.mainhand
+/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.feet from entity Bawnorton weapon.mainhand
+/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.legs from entity Bawnorton weapon.mainhand
+/data modify entity a5429ca0-3b42-492d-a919-a18964dd2581 NoBase set value 1b
+/data get entity a5429ca0-3b42-492d-a919-a18964dd2581
+/data modify entity a5429ca0-3b42-492d-a919-a18964dd2581 Invisible set value 1b
+/data modify entity a5429ca0-3b42-492d-a919-a18964dd2581 Invisible set value 0b
+/give Bawnorton minecraft:crafting_table
+/give Bawnorton minecraft:leather_chestplate
