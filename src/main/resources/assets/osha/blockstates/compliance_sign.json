@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "osha:block/compliance_sign"
+    }
+  }
+}

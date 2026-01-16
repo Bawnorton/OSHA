@@ -23,10 +23,26 @@ abstract class CreativeModeTabsMixin {
 					opcode = Opcodes.GETSTATIC
 			)
 	)
-	private static void addTrimicaItems(CreativeModeTab.ItemDisplayParameters itemDisplayParameters, CreativeModeTab.Output output, CallbackInfo ci) {
+	private static void addOSHAArmour(CreativeModeTab.ItemDisplayParameters itemDisplayParameters, CreativeModeTab.Output output, CallbackInfo ci) {
 		output.accept(OSHAItems.OSHA_HELMET);
 		output.accept(OSHAItems.OSHA_CHESTPLATE);
 		output.accept(OSHAItems.OSHA_LEGGINGS);
 		output.accept(OSHAItems.OSHA_BOOTS);
+	}
+
+	@Inject(
+			//? if fabric {
+			method = "method_51332",
+			//?} else {
+			/*method = "lambda$bootstrap$11",
+			*///?}
+			at = @At(
+					value = "FIELD",
+					target = "Lnet/minecraft/world/item/Items;CHEST:Lnet/minecraft/world/item/Item;",
+					opcode = Opcodes.GETSTATIC
+			)
+	)
+	private static void addOSHASign(CreativeModeTab.ItemDisplayParameters itemDisplayParameters, CreativeModeTab.Output output, CallbackInfo ci) {
+		output.accept(OSHAItems.OSHA_COMPLIANCE_SIGN);
 	}
 }

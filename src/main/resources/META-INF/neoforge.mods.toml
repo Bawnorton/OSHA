@@ -21,3 +21,8 @@ side = "BOTH"
 modId = "minecraft"
 type = "required"
 versionRange = "[${minecraft_dependency},)"
+
+[[dependencies.${ mod_id }]]
+modId = "configurable"
+type = "required"
+versionRange = "[3.2.0,)"

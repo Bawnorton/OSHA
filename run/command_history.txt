@@ -1,26 +1,50 @@
-/give Bawnorton osha:osha_boots
-/gamemode sue
-/gamemode survival
-/give Bawnorton osha:osha_helmet
-/give Bawnorton osha:osha_chestplate
-/give Bawnorton osha:osha_leggings
-/give Bawnorton minecraft:item_frame 64
-/gamemode creative
-/gamemode spectator
-/gamemode creative
-/time set noon
-/summon husk ~ ~ ~ {NoAI:1b}
-/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.head from entity Bawnorton weapon.mainhand
-/time set noon
-/gamerule doDaylightCycle false
-/weather clear 9999d
-/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.head from entity Bawnorton weapon.mainhand
-/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.chest from entity Bawnorton weapon.mainhand
-/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.feet from entity Bawnorton weapon.mainhand
-/item replace entity 47192beb-708a-471a-b281-12744b82efbe armor.legs from entity Bawnorton weapon.mainhand
-/data modify entity a5429ca0-3b42-492d-a919-a18964dd2581 NoBase set value 1b
 /data get entity a5429ca0-3b42-492d-a919-a18964dd2581
 /data modify entity a5429ca0-3b42-492d-a919-a18964dd2581 Invisible set value 1b
 /data modify entity a5429ca0-3b42-492d-a919-a18964dd2581 Invisible set value 0b
 /give Bawnorton minecraft:crafting_table
 /give Bawnorton minecraft:leather_chestplate
+/gamemode survival
+/give Bawnorton osha:osha_leggings
+/kill @e[type=item]
+/give Bawnorton osha:osha_compliance_sign
+/give Bawnorton minecraft:white_dye
+/give Bawnorton osha:osha_compliance_sign
+/give Bawnorton minecraft:diamond_axe
+/give Bawnorton osha:osha_compliance_sign
+/give Bawnorton minecraft:iron_pickaxe
+/setblock 4 -62 6 osha:compliance_sign
+/setblock 4 -6 6 osha:compliance_sign
+/setblock 4 -60 6 osha:compliance_sign
+/give Bawnorton piston
+/give Bawnorton lever
+/give Bawnorton tnt
+/clear
+/kill @e[type=!player]
+/setblock 4 -60 6 air
+/gamemode creative
+/give Bawnorton osha:osha_compliance_sign
+/setblock 8 -60 8 osha:compliance_sign
+/give Bawnorton minecraft:diamond_axe
+/gamemode survival
+/give Bawnorton minecraft:diamond_pickaxe
+/give Bawnorton piston
+/give Bawnorton minecraft:lever
+/setblock 8 -60 8 air
+/give Bawnorton osha:osha_compliance_sign
+/give Bawnorton minecraft:white_dye
+/setblock 7 -60 5 air
+/give Bawnorton minecraft:white_dye 23
+/give Bawnorton minecraft:white_dye
+/give Bawnorton osha:osha_compliance_sign
+/setblock 8 -60 5 air
+/give Bawnorton osha:osha_compliance_sign
+/setblock 8 -60 5 air
+/setblock 7 -60 3 air
+/give Bawnorton osha:osha_compliance_sign 64
+/setblock 8 -60 3 air
+/setblock 9 -60 2 air
+/setblock 10 -60 0 air
+/give Bawnorton osha:osha_compliance_sign 64
+/give Bawnorton minecraft:white_dye
+/give Bawnorton acacia_sign
+/gamemode creative

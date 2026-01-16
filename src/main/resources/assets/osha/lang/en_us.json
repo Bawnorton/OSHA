@@ -2,5 +2,8 @@
   "item.osha.osha_chestplate": "High Vis Jacket",
   "item.osha.osha_leggings": "Work Pants",
   "item.osha.osha_boots": "Steel Toe Boots",
-  "item.osha.osha_helmet": "Hard Hat"
+  "item.osha.osha_helmet": "Hard Hat",
+  "block.osha.compliance_sign": "OSHA Compliance Sign",
+  "message.osha.not_officer": "You must be an OSHA Officer to hold this item.",
+  "message.osha.cannot_edit_sign": "You must be an OSHA Officer to edit this sign."
 }

@@ -3,9 +3,12 @@ package com.bawnorton.osha.data.provider;
 import com.bawnorton.osha.item.OSHAItems;
 import net.minecraft.advancements.Criterion;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
+import net.minecraft.advancements.critereon.ItemPredicate;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 
@@ -46,6 +49,14 @@ public interface OSHARecipeProvider {
 				.pattern("ZXZ")
 				.unlockedBy("has_iron_boots", has(Items.IRON_BOOTS))
 				.save(output);
+		shaped(RecipeCategory.DECORATIONS, OSHAItems.OSHA_COMPLIANCE_SIGN)
+				.define('X', ItemTags.SIGNS)
+				.define('Y', Items.IRON_NUGGET)
+				.pattern("YYY")
+				.pattern("YXY")
+				.pattern("YYY")
+				.unlockedBy("has_sign", has(ItemTags.SIGNS))
+				.save(output);
 	}
 
 	static ShapedRecipeBuilder shaped(RecipeCategory recipeCategory, Item item) {
@@ -54,5 +65,9 @@ public interface OSHARecipeProvider {
 
 	static Criterion<InventoryChangeTrigger.TriggerInstance> has(Item item) {
 		return InventoryChangeTrigger.TriggerInstance.hasItems(item);
+	}
+
+	static Criterion<InventoryChangeTrigger.TriggerInstance> has(TagKey<Item> items) {
+		return InventoryChangeTrigger.TriggerInstance.hasItems(ItemPredicate.Builder.item().of(items).build());
 	}
 }
